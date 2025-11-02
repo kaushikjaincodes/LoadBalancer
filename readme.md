@@ -1,9 +1,7 @@
-Sure — here’s a clean, well-formatted **README.md** version of your project documentation that you can copy-paste directly into your repo 👇
-
----
 
 
-# 🧠 Simulated Network Load Balancer in Java
+
+#  Simulated Network Load Balancer in Java
 
 A **Java-based simulation** of a network load balancer that demonstrates how incoming network traffic can be distributed across multiple backend servers using various strategies.  
 This project highlights key software engineering concepts like **OOP**, **Concurrency**, and the **Strategy Design Pattern**.
